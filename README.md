@@ -1,38 +1,39 @@
 # Abdulmajid Almohamed
 
-Computer Engineering student at Malmö University, Sweden, studying Datateknik och Mobil IT, a 180-credit Bachelor of Science in Engineering programme.
+I'm a Computer Engineering student at Malmö University, studying Datateknik och Mobil IT, a three-year engineering programme worth 180 credits.
 
-My technical interests include software development, backend systems, embedded systems and IoT. My university projects include Java client-server applications, Android development with Kotlin, and sensor-based systems using Arduino and ESP32.
+I'm interested in software development and embedded systems. My projects include Android apps, Java servers and sensor-based systems built with Arduino and ESP32.
 
-## Technologies
+## Skills
 
-- **Programming:** Java, C, C++, C#, Python, Kotlin, JavaScript and SQL
+- **Languages:** Java, C, C++, C#, Python, Kotlin, JavaScript and SQL
 - **Web and backend:** .NET, FastAPI, REST APIs, React and PostgreSQL
 - **Embedded systems:** Arduino, ESP32, FreeRTOS and I2C
 - **Tools:** Git, GitHub, Linux, Android Studio and PlatformIO
 
-## Selected projects
+## Projects
 
-The projects below were developed collaboratively during my studies.
+These are group projects from my university studies.
 
 ### [Smart Parking System](https://github.com/Abdulmajid-Almohamed/smart-parking-system)
 
-An Android client, Java TCP server and Arduino sensor node for displaying parking-space availability. The repository documents the available components and the limitations of the published prototype.
+An Android app that shows parking availability using data from Arduino sensors and a Java TCP server.
 
-**Kotlin · Java · Arduino · Jetpack Compose · TCP/IP**
-[Course-project demonstration](https://youtu.be/16W3iPdV-Gw)
+Kotlin, Java, Arduino, Jetpack Compose and TCP/IP.
+
+[Watch the demo](https://youtu.be/16W3iPdV-Gw)
 
 ### [Smart Plug Energy Monitor](https://github.com/Abdulmajid-Almohamed/java-smartplug-energy-monitor)
 
-A Java client-server project for energy monitoring, with a Swing interface and TCP communication. Requires an external course support library. Shared university course project.
+A Java application that simulates smart plugs and displays their power readings in a Swing dashboard. Running it requires the support library from the course.
 
-**Java · Swing · TCP sockets · Multithreading**
+Java, Swing, TCP sockets and threads.
 
 ### [ESP32 Step Counter](https://github.com/Abdulmajid-Almohamed/esp32-mpu6050-step-counter)
 
-An embedded step-counter project using an ESP32, an MPU6050 sensor and a circular buffer. Shared university course project.
+A step-counter prototype that reads an MPU6050 accelerometer and processes the data using FreeRTOS tasks and a circular buffer.
 
-**C · ESP32 · MPU6050 · I2C · FreeRTOS · PlatformIO**
+C, ESP32, MPU6050, I2C, FreeRTOS and PlatformIO.
 
 ## Contact
 
