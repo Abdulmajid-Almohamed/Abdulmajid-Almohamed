@@ -23,6 +23,12 @@ Kotlin, Java, Arduino, Jetpack Compose and TCP/IP.
 
 [Watch the demo](https://youtu.be/16W3iPdV-Gw)
 
+### [Marker-Controlled Audio](https://github.com/Abdulmajid-Almohamed/marker-controlled-audio)
+
+A camera-based C++ app that uses a printed marker to control sound. Moving the marker changes pitch, rotating it adjusts volume, and playback stops when the marker is lost.
+
+C++17, OpenCV, SFML and CMake.
+
 ### [Smart Plug Energy Monitor](https://github.com/Abdulmajid-Almohamed/java-smartplug-energy-monitor)
 
 A Java application that simulates smart plugs and displays their power readings in a Swing dashboard. Running it requires the support library from the course.
