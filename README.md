@@ -1,6 +1,7 @@
 # Abdulmajid Almohamed
 
-I'm a Computer Engineering student at Malmö University, studying Datateknik och Mobil IT, a three-year engineering programme worth 180 credits.
+I'm a Computer Engineering student at Malmö University, studying Datateknik och Mobil IT, a three-year engineering programme
+.
 
 I'm interested in software development and embedded systems. My projects include Android apps, Java servers and sensor-based systems built with Arduino and ESP32.
 
