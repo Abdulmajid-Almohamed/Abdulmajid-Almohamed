@@ -35,17 +35,17 @@ A step-counter prototype that reads an MPU6050 accelerometer and processes the d
 
 C, ESP32, MPU6050, I2C, FreeRTOS and PlatformIO.
 
-### [Air Quality Simulation](https://github.com/Abdulmajid-Almohamed/air-quality-simulation)
-
-A Java map simulation where vehicles and woodland affect pollution levels. Each element has its own behaviour, using inheritance and polymorphism.
-
-Java, object-oriented programming and Swing-based course tools.
-
 ### [Weather Sensor Logger](https://github.com/Abdulmajid-Almohamed/weather-sensor-logger)
 
 A Java app that reads simulated weather sensors, displays temperatures on a map and saves readings through a separate logging thread.
 
 Java, threads, data streams and buffered file logging.
+
+### [Air Quality Simulation](https://github.com/Abdulmajid-Almohamed/air-quality-simulation)
+
+A Java map simulation where vehicles and woodland affect pollution levels. Each element has its own behaviour, using inheritance and polymorphism.
+
+Java, object-oriented programming and Swing-based course tools.
 
 ## Contact
 
